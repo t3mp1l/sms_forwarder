@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory android:title="Webhook">
+
+        <EditTextPreference
+            android:key="webhook_url"
+            android:title="Webhook URL"
+            android:hint="https://your-server.com/hook"
+            android:inputType="textUri"
+            android:summary="%s"
+            app:useSimpleSummaryProvider="true" />
+
+        <EditTextPreference
+            android:key="device_id"
+            android:title="Device Identifier"
+            android:summary="%s"
+            android:defaultValue="device-1"
+            app:useSimpleSummaryProvider="true" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="Forwarding">
+
+        <SwitchPreferenceCompat
+            android:key="sms_enabled"
+            android:title="Forward SMS Messages"
+            android:summary="Capture incoming SMS and send to webhook"
+            android:defaultValue="false" />
+
+        <SwitchPreferenceCompat
+            android:key="notification_enabled"
+            android:title="Forward Notifications"
+            android:summary="Capture app notifications and send to webhook"
+            android:defaultValue="false" />
+
+        <SwitchPreferenceCompat
+            android:key="wifi_only"
+            android:title="Forward on Wi-Fi Only"
+            android:summary="Do not use mobile data for delivery"
+            android:defaultValue="false" />
+
+        <EditTextPreference
+            android:key="allowed_packages"
+            android:title="Allowed App Packages"
+            android:summary="Comma-separated package names, empty = all apps"
+            app:useSimpleSummaryProvider="true" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="Reliability">
+
+        <SeekBarPreference
+            android:key="max_retries"
+            android:title="Max Retry Attempts"
+            android:summary="Maximum number of retries for failed deliveries"
+            android:defaultValue="3"
+            android:min="0"
+            android:max="10" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

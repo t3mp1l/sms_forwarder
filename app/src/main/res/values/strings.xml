@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SMS &amp; Notif Forwarder</string>
+    <string name="notification_listener_label">SMS &amp; Notif Forwarder</string>
+
+    <!-- Status labels -->
+    <string name="status_enabled">Enabled</string>
+    <string name="status_disabled">Disabled</string>
+    <string name="webhook_not_configured">Not configured — open Settings</string>
+    <string name="pending_count">Pending delivery: %d</string>
+
+    <!-- Permissions -->
+    <string name="permissions_required_message">SMS permission is required for SMS forwarding</string>
+
+    <!-- Notification access -->
+    <string name="notification_access_title">Notification Access Required</string>
+    <string name="notification_access_message">Tap to open system settings and grant notification access to enable notification forwarding.</string>
+    <string name="btn_grant_access">Grant Access</string>
+
+    <!-- Buttons -->
+    <string name="btn_start_service">Start Service</string>
+    <string name="btn_stop_service">Stop Service</string>
+
+    <!-- Labels -->
+    <string name="label_webhook_url">Webhook URL</string>
+    <string name="label_sms_forwarding">SMS Forwarding</string>
+    <string name="label_notif_forwarding">Notification Forwarding</string>
+    <string name="label_event_log">Event Log</string>
+    <string name="label_settings">Settings</string>
+</resources>
